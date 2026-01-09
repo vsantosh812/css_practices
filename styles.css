@@ -1,0 +1,123 @@
+body {
+    background-color: rgba(96, 91, 113)
+}
+
+.login_card {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   height: 550px;
+   width: 900px;
+   background-color: rgba(45, 38, 56);
+   border-radius: 2%;
+   display: flex;
+   padding: 10px;
+   color: rgba(255, 251, 255);
+}
+
+.title {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.login {
+    color: #7e7a89;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+img {
+    border-radius: 2%;
+}
+
+.account {
+    margin-left: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.row1 {
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    background-color: rgba(60, 55, 77);
+    padding: 15px;
+    border-radius: 12px;
+    color: white;
+}
+
+.agreement {
+    display: flex;
+    align-items: center;
+    margin-top: 13px;
+    gap: 4px;
+}
+
+.submit {
+    background-color: rgba(110, 84, 181);
+    color: white;
+    font-size: 18px;
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+
+.hr-with-text {
+  display: flex;
+  align-items: center; 
+  text-align: center;
+  margin: 20px 0; 
+}
+
+.hr-with-text::before,
+.hr-with-text::after {
+  content: ""; 
+  flex-grow: 1; 
+  background-color: rgba(96, 91, 113);
+  height: 1px; 
+}
+
+.hr-with-text::before {
+  margin-right: 15px;
+}
+
+.hr-with-text::after {
+  margin-left: 15px; 
+}
+
+
+.hr-with-text span {
+  padding: 0 10px;
+}
+
+.external-accounts {
+  padding: 15px;
+  background-color: rgba(45, 38, 56);
+  color: white;
+  border-radius: 5px;
+  border: 1px solid white;
+  width: 40%;
+  margin-left: 1px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 18px;
+  flex-grow: 1;
+}
